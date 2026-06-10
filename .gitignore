@@ -1,0 +1,19 @@
+# clasp credentials (ห้าม commit เด็ดขาด)
+.clasprc.json
+.clasprc-*.json
+
+# environment / secrets
+.env
+.env.local
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Node
+node_modules/

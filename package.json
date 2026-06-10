@@ -1,0 +1,16 @@
+{
+  "name": "sct-doc-correction",
+  "version": "1.0.0",
+  "description": "ระบบแจ้งแก้ไขเอกสาร บัญชี-จัดซื้อ · บริษัท ศรีชลธร จำกัด",
+  "scripts": {
+    "push":   "clasp push",
+    "pull":   "clasp pull",
+    "deploy": "clasp deploy",
+    "open":   "clasp open",
+    "status": "clasp status",
+    "logs":   "clasp logs"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
+  }
+}
